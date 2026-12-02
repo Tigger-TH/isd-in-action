@@ -46,5 +46,4 @@ public class Taco {
     }
     return total;
   }
-
 }
