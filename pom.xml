@@ -26,7 +26,7 @@
 
     <modules>
         <module>tacocloud-domain</module>
-        <!-- <module>tacocloud-data</module> -->
+        <module>tacocloud-data</module>
         <!-- <module>tacocloud-security</module> -->
         <!-- <module>tacocloud-web</module> -->
         <!-- <module>tacocloud-api</module> -->
